@@ -1,0 +1,14 @@
+{
+  "name": "event-photo-booth-kiosk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Optional Electron kiosk wrapper for the event photo booth.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "start:dev": "cross-env BOOTH_DEV_URL=http://127.0.0.1:5173 electron ."
+  },
+  "devDependencies": {
+    "electron": "^31.2.0"
+  }
+}
